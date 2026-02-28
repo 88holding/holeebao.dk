@@ -167,7 +167,7 @@ export default function HomePage() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <img
-              src="/images/FINAL-FINAL-HLB-MENU-3_1.png"
+              src="/images/HLB Menu 260226 Final_1.png"
               alt="Ho Lee Bao Menu"
               className="w-full h-auto"
               loading="lazy"
