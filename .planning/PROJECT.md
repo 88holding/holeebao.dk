@@ -1,5 +1,15 @@
 # Holee Bao — Community Page
 
+## Current Milestone: v1.0 Run Club Launch
+
+**Goal:** Build a community page with run club introduction and event signup so people can find out about the run club and register for the first run.
+
+**Target features:**
+- Community page accessible from site navigation
+- Run club intro section
+- Signup form (name, email, phone) stored in Supabase
+- Post-signup confirmation
+
 ## What This Is
 
 A new community page for the Holee Bao restaurant website, starting with a run club introduction and event signup form. This is the first step toward building community engagement beyond the restaurant itself. The page lets visitors learn about the Holee Bao run club and sign up for the inaugural run.
@@ -59,4 +69,4 @@ People can find out about the run club and sign up for the first run so the team
 | Single community page (not section on homepage) | Dedicated page allows room to grow later | — Pending |
 
 ---
-*Last updated: 2026-03-05 after initialization*
+*Last updated: 2026-03-05 after milestone v1.0 started*
