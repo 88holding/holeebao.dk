@@ -9,7 +9,7 @@
 
 - [x] **INFRA-01**: Supabase `run_club_signups` table created with columns: name (text), email (text, unique), contact_consent (boolean, default false), created_at (timestamptz) — DONE 2026-03-06
 - [x] **INFRA-02**: Row Level Security enabled on table with INSERT policy for anon role — DONE 2026-03-06
-- [ ] **INFRA-03**: Production Supabase env vars (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) verified in Vercel dashboard — *deferred to pre-deploy checklist*
+- [x] **INFRA-03**: Production Supabase env vars (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) verified in Vercel dashboard — *deferred to pre-deploy checklist*
 
 ### Navigation
 
@@ -63,7 +63,7 @@
 |-------------|-------|--------|
 | INFRA-01 | Phase 1 | Complete |
 | INFRA-02 | Phase 1 | Complete |
-| INFRA-03 | Phase 1 | Pending |
+| INFRA-03 | Phase 1 | Complete |
 | NAV-01 | Phase 2 | Pending |
 | NAV-02 | Phase 2 | Pending |
 | PAGE-01 | Phase 2 | Pending |

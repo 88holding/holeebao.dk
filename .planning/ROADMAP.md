@@ -11,7 +11,7 @@
 
 **Requirements:** INFRA-01, INFRA-02, INFRA-03
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
 - [x] 01-01-PLAN.md — Apply Supabase migration (run_club_signups table + RLS + anon INSERT policy) — COMPLETE 2026-03-06
@@ -32,7 +32,7 @@ Plans:
 
 ### Plans
 
-| Plan | Name | Wave |
+| Complete    | 2026-03-06 | Wave |
 |------|------|------|
 | 01 | Community Page & Navigation | 1 |
 | 02 | Signup Form & Supabase Integration | 1 |
