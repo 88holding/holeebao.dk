@@ -1,0 +1,43 @@
+# Roadmap: Holee Bao — Community Page
+
+**Milestone:** v1.0 Run Club Launch
+**Goal:** Build a community page with run club introduction and event signup so people can find out about the run club and register for the first run.
+
+---
+
+## Phase 1: Infrastructure
+
+**Goal:** Create and configure the Supabase database table for run club signups with proper security policies.
+
+**Requirements:** INFRA-01, INFRA-02, INFRA-03
+
+**Plans:** 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md — Apply Supabase migration (run_club_signups table + RLS + anon INSERT policy) and verify Vercel production env vars
+
+### Plans
+
+| Plan | Name | Wave |
+|------|------|------|
+| 01 | Supabase Table & RLS | 1 |
+
+---
+
+## Phase 2: Community Page
+
+**Goal:** Build the community page with run club intro, signup form, navigation integration, and post-signup confirmation with confetti.
+
+**Requirements:** NAV-01, NAV-02, PAGE-01, FORM-01, FORM-02, FORM-03, FORM-04, FORM-05
+
+### Plans
+
+| Plan | Name | Wave |
+|------|------|------|
+| 01 | Community Page & Navigation | 1 |
+| 02 | Signup Form & Supabase Integration | 1 |
+| 03 | Success State & Confetti | 2 |
+
+---
+
+*Created: 2026-03-06*
