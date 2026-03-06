@@ -14,7 +14,7 @@
 **Plans:** 1 plan
 
 Plans:
-- [ ] 01-01-PLAN.md — Apply Supabase migration (run_club_signups table + RLS + anon INSERT policy) and verify Vercel production env vars
+- [x] 01-01-PLAN.md — Apply Supabase migration (run_club_signups table + RLS + anon INSERT policy) — COMPLETE 2026-03-06
 
 ### Plans
 

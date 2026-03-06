@@ -7,9 +7,9 @@
 
 ### Infrastructure
 
-- [ ] **INFRA-01**: Supabase `run_club_signups` table created with columns: name (text), email (text, unique), phone (text, nullable), created_at (timestamptz)
-- [ ] **INFRA-02**: Row Level Security enabled on table with INSERT policy for anon role
-- [ ] **INFRA-03**: Production Supabase env vars (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) verified in Vercel dashboard
+- [x] **INFRA-01**: Supabase `run_club_signups` table created with columns: name (text), email (text, unique), contact_consent (boolean, default false), created_at (timestamptz) — DONE 2026-03-06
+- [x] **INFRA-02**: Row Level Security enabled on table with INSERT policy for anon role — DONE 2026-03-06
+- [ ] **INFRA-03**: Production Supabase env vars (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`) verified in Vercel dashboard — *deferred to pre-deploy checklist*
 
 ### Navigation
 
@@ -22,7 +22,7 @@
 
 ### Signup Form
 
-- [ ] **FORM-01**: Form collects name (required), email (required), and phone (optional)
+- [ ] **FORM-01**: Form collects name (required), email (required), and "Can we contact you about future events?" opt-in checkbox
 - [ ] **FORM-02**: Submit button disables and shows loading state during submission
 - [ ] **FORM-03**: Inline success confirmation displayed after successful signup
 - [ ] **FORM-04**: Confetti animation plays on successful signup
@@ -43,7 +43,7 @@
 
 | Feature | Reason |
 |---------|--------|
-| Multi-step form | Three fields don't warrant wizard treatment |
+| Multi-step form | Two fields + checkbox don't warrant wizard treatment |
 | User accounts / auth | Simple headcount form, no login needed |
 | Payment / ticketing | Free community event |
 | Recurring event management | Single first event only |
@@ -53,7 +53,7 @@
 
 | Decision | Rationale |
 |----------|-----------|
-| Phone field is optional | Better completion rates; still useful if provided |
+| Contact consent checkbox instead of phone | Opt-in for future events is more useful than phone; better completion rates |
 | Unique constraint on email | Prevents duplicate rows, cleaner headcount |
 | No email confirmation in v1 | Avoids email infra complexity; inline success state is sufficient |
 
@@ -61,8 +61,8 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INFRA-01 | Phase 1 | Pending |
-| INFRA-02 | Phase 1 | Pending |
+| INFRA-01 | Phase 1 | Complete |
+| INFRA-02 | Phase 1 | Complete |
 | INFRA-03 | Phase 1 | Pending |
 | NAV-01 | Phase 2 | Pending |
 | NAV-02 | Phase 2 | Pending |
@@ -80,4 +80,4 @@
 
 ---
 *Requirements defined: 2026-03-05*
-*Last updated: 2026-03-05 after initial definition*
+*Last updated: 2026-03-06 — INFRA-01, INFRA-02 marked complete (01-01 plan)*
