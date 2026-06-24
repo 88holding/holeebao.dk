@@ -312,7 +312,10 @@ export default function HomePage() {
                   <span className="text-gray-900 font-bold">11:00 - 20:00</span>
                 </div>
               </div>
-              <p className="text-gray-500 text-sm mt-4 text-center">
+              <p className="text-gray-900 font-semibold text-sm mt-4 text-center">
+                Kitchen closes at 19:45
+              </p>
+              <p className="text-gray-500 text-sm mt-1 text-center">
                 Walk-in only • No reservations needed
               </p>
             </motion.div>

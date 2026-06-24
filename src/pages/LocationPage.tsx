@@ -136,7 +136,10 @@ export default function LocationPage() {
               <HoursRow day="Sunday" hours="11:00 - 20:00" />
             </div>
 
-            <div className="mt-8 text-center">
+            <div className="mt-8 text-center space-y-1">
+              <p className="text-white font-medium text-sm">
+                Kitchen closes at 19:45
+              </p>
               <p className="text-white/60 text-sm">
                 Weekend Specials available Saturdays & Sundays
               </p>
