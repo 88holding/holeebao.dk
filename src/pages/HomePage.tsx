@@ -4,6 +4,7 @@ import SteamEffect from '../components/effects/SteamEffect';
 import TiltWrapper from '../components/effects/TiltWrapper';
 import Footer from '../components/layout/Footer';
 import OpenStatus from '../components/ui/OpenStatus';
+import MenuViewer from '../components/ui/MenuViewer';
 
 export default function HomePage() {
   const emailUser = 'info';
@@ -159,26 +160,9 @@ export default function HomePage() {
             </p>
           </motion.div>
 
-          {/* Menu Images — food + drinks posters */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            {[
-              { webp: '/images/HLB-Menu-2026.webp', full: '/images/HLB-Menu-2026.png', alt: 'Ho Lee Bao food menu' },
-              { webp: '/images/HLB-Drinks-2026.webp', full: '/images/HLB-Drinks-2026.png', alt: 'Ho Lee Bao drinks menu' },
-            ].map((m, i) => (
-              <motion.a
-                key={m.webp}
-                href={m.full}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block rounded-3xl overflow-hidden shadow-2xl ring-1 ring-white/20 hover:ring-white/40 transition"
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: 0.15 + i * 0.1 }}
-              >
-                <img src={m.webp} alt={m.alt} className="w-full h-auto" loading="lazy" />
-              </motion.a>
-            ))}
+          {/* Menu — one at a time, tap to read full size */}
+          <div className="mb-12">
+            <MenuViewer />
           </div>
 
           {/* CTAs */}

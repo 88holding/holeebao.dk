@@ -2,23 +2,7 @@ import { motion } from 'framer-motion';
 import { useEffect } from 'react';
 import Footer from '../components/layout/Footer';
 import OpenStatus from '../components/ui/OpenStatus';
-
-const POSTERS = [
-  {
-    label: 'Food',
-    zh: '菜单',
-    webp: '/images/HLB-Menu-2026.webp',
-    full: '/images/HLB-Menu-2026.png',
-    alt: 'Ho Lee Bao food menu — dim sum, baos, noodles & weekend specials',
-  },
-  {
-    label: 'Drinks',
-    zh: '饮品',
-    webp: '/images/HLB-Drinks-2026.webp',
-    full: '/images/HLB-Drinks-2026.png',
-    alt: 'Ho Lee Bao drinks menu',
-  },
-];
+import MenuViewer from '../components/ui/MenuViewer';
 
 const NOTES = [
   { en: 'Order at the bar', zh: '请在吧台点餐' },
@@ -60,38 +44,8 @@ export default function MenuPage() {
           ))}
         </div>
 
-        {/* Posters */}
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-          {POSTERS.map((p, i) => (
-            <motion.figure
-              key={p.label}
-              initial={{ opacity: 0, y: 28 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: i * 0.1 }}
-            >
-              <a
-                href={p.full}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group block overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/20 transition hover:ring-white/40"
-                aria-label={`Open full ${p.label.toLowerCase()} menu`}
-              >
-                <img
-                  src={p.webp}
-                  alt={p.alt}
-                  className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
-                  loading={i === 0 ? 'eager' : 'lazy'}
-                />
-              </a>
-              <figcaption className="mt-3 text-center">
-                <span className="font-display text-xl font-bold text-white">{p.label}</span>
-                <span className="ml-2 text-white/60">{p.zh}</span>
-                <span className="ml-2 text-sm text-white/50">· tap to enlarge</span>
-              </figcaption>
-            </motion.figure>
-          ))}
-        </div>
+        {/* Menu — one at a time, tap to read full size */}
+        <MenuViewer />
 
         {/* Order CTAs */}
         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
