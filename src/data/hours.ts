@@ -12,7 +12,7 @@ type DaySchedule = { open: number; kitchen: number; close: number } | null;
 // Index 0 = Sunday ... 6 = Saturday. null = closed that day.
 export const SCHEDULE: DaySchedule[] = [
   { open: H(12), kitchen: KITCHEN_CLOSE, close: DOORS_CLOSE }, // Sun
-  { open: H(17), kitchen: KITCHEN_CLOSE, close: DOORS_CLOSE }, // Mon
+  null, // Mon — closed
   { open: H(17), kitchen: KITCHEN_CLOSE, close: DOORS_CLOSE }, // Tue
   { open: H(17), kitchen: KITCHEN_CLOSE, close: DOORS_CLOSE }, // Wed
   { open: H(17), kitchen: KITCHEN_CLOSE, close: DOORS_CLOSE }, // Thu

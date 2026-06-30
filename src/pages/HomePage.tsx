@@ -308,7 +308,11 @@ export default function HomePage() {
               </div>
               <div className="space-y-3">
                 <div className="flex justify-between items-center py-2 border-b border-gray-200">
-                  <span className="text-gray-700">Monday - Friday</span>
+                  <span className="text-gray-500">Monday</span>
+                  <span className="text-gray-400 font-medium">Closed</span>
+                </div>
+                <div className="flex justify-between items-center py-2 border-b border-gray-200">
+                  <span className="text-gray-700">Tuesday - Friday</span>
                   <span className="text-gray-900 font-bold">17:00 - 21:00</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-gray-200">

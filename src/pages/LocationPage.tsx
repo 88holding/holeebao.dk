@@ -129,7 +129,8 @@ export default function LocationPage() {
             </div>
 
             <div className="max-w-md mx-auto space-y-4">
-              <HoursRow day="Monday – Friday" hours="17:00 - 21:00" />
+              <HoursRow day="Monday" hours="Closed" />
+              <HoursRow day="Tuesday – Friday" hours="17:00 - 21:00" />
               <HoursRow day="Saturday – Sunday" hours="12:00 - 21:00" />
             </div>
 
