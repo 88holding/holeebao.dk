@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import SteamEffect from '../components/effects/SteamEffect';
 import TiltWrapper from '../components/effects/TiltWrapper';
 import Footer from '../components/layout/Footer';
+import OpenStatus from '../components/ui/OpenStatus';
 
 export default function HomePage() {
   const emailUser = 'info';
@@ -158,21 +159,27 @@ export default function HomePage() {
             </p>
           </motion.div>
 
-          {/* Menu Image */}
-          <motion.div
-            className="rounded-3xl overflow-hidden shadow-2xl mb-12"
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-          >
-            <img
-              src="/images/HLB Menu 260226 Final_1.png"
-              alt="Ho Lee Bao Menu"
-              className="w-full h-auto"
-              loading="lazy"
-            />
-          </motion.div>
+          {/* Menu Images — food + drinks posters */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            {[
+              { webp: '/images/HLB-Menu-2026.webp', full: '/images/HLB-Menu-2026.png', alt: 'Ho Lee Bao food menu' },
+              { webp: '/images/HLB-Drinks-2026.webp', full: '/images/HLB-Drinks-2026.png', alt: 'Ho Lee Bao drinks menu' },
+            ].map((m, i) => (
+              <motion.a
+                key={m.webp}
+                href={m.full}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block rounded-3xl overflow-hidden shadow-2xl ring-1 ring-white/20 hover:ring-white/40 transition"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7, delay: 0.15 + i * 0.1 }}
+              >
+                <img src={m.webp} alt={m.alt} className="w-full h-auto" loading="lazy" />
+              </motion.a>
+            ))}
+          </div>
 
           {/* CTAs */}
           <motion.div
@@ -296,23 +303,23 @@ export default function HomePage() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h3 className="text-gray-900 font-bold text-2xl">Hours</h3>
+                <h3 className="text-gray-900 font-bold text-2xl mb-4">Hours</h3>
+                <OpenStatus tone="onLight" />
               </div>
               <div className="space-y-3">
                 <div className="flex justify-between items-center py-2 border-b border-gray-200">
-                  <span className="text-gray-500">Monday</span>
-                  <span className="text-gray-400 font-medium">Closed</span>
-                </div>
-                <div className="flex justify-between items-center py-2 border-b border-gray-200">
-                  <span className="text-gray-700">Tuesday - Friday</span>
-                  <span className="text-gray-900 font-bold">15:00 - 20:00</span>
+                  <span className="text-gray-700">Monday - Friday</span>
+                  <span className="text-gray-900 font-bold">17:00 - 21:00</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-gray-200">
                   <span className="text-gray-700">Saturday - Sunday</span>
-                  <span className="text-gray-900 font-bold">11:00 - 20:00</span>
+                  <span className="text-gray-900 font-bold">12:00 - 21:00</span>
                 </div>
               </div>
-              <p className="text-gray-500 text-sm mt-4 text-center">
+              <p className="text-gray-900 font-semibold text-sm mt-4 text-center">
+                Kitchen closes at 20:45
+              </p>
+              <p className="text-gray-500 text-sm mt-1 text-center">
                 Walk-in only • No reservations needed
               </p>
             </motion.div>

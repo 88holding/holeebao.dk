@@ -3,6 +3,7 @@ import { useState, useEffect, useLayoutEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navigation from './components/layout/Navigation';
 import HomePage from './pages/HomePage';
+import MenuPage from './pages/MenuPage';
 import AboutPage from './pages/AboutPage';
 import LocationPage from './pages/LocationPage';
 import LoadingScreen from './components/layout/LoadingScreen';
@@ -156,6 +157,7 @@ export default function AppRouter() {
             <div className="relative z-10 pt-20 w-full max-w-full overflow-x-hidden">
               <Routes>
                 <Route path="/" element={<HomePage />} />
+                <Route path="/menu" element={<MenuPage />} />
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/location" element={<LocationPage />} />
               </Routes>

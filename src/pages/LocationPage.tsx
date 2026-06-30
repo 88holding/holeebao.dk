@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { useEffect } from 'react';
 import Footer from '../components/layout/Footer';
+import OpenStatus from '../components/ui/OpenStatus';
 
 // SVG Icon component
 const LocationIcon = ({ type }: { type: string }) => {
@@ -121,22 +122,21 @@ export default function LocationPage() {
               <div className="flex justify-center mb-4">
                 <LocationIcon type="clock" />
               </div>
-              <h2 className="text-white font-display font-bold text-3xl mb-6">
+              <h2 className="text-white font-display font-bold text-3xl mb-5">
                 Opening Hours
               </h2>
+              <OpenStatus tone="onGold" />
             </div>
 
             <div className="max-w-md mx-auto space-y-4">
-              <HoursRow day="Monday" hours="Closed" />
-              <HoursRow day="Tuesday" hours="15:00 - 20:00" />
-              <HoursRow day="Wednesday" hours="15:00 - 20:00" />
-              <HoursRow day="Thursday" hours="15:00 - 20:00" />
-              <HoursRow day="Friday" hours="15:00 - 20:00" />
-              <HoursRow day="Saturday" hours="11:00 - 20:00" />
-              <HoursRow day="Sunday" hours="11:00 - 20:00" />
+              <HoursRow day="Monday – Friday" hours="17:00 - 21:00" />
+              <HoursRow day="Saturday – Sunday" hours="12:00 - 21:00" />
             </div>
 
-            <div className="mt-8 text-center">
+            <div className="mt-8 text-center space-y-1">
+              <p className="text-white font-medium text-sm">
+                Kitchen closes at 20:45
+              </p>
               <p className="text-white/60 text-sm">
                 Weekend Specials available Saturdays & Sundays
               </p>
