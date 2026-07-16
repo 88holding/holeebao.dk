@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage';
 import MenuPage from './pages/MenuPage';
 import AboutPage from './pages/AboutPage';
 import LocationPage from './pages/LocationPage';
+import PrivacyPage from './pages/PrivacyPage';
 import LoadingScreen from './components/layout/LoadingScreen';
 import Threads from './components/effects/Threads';
 
@@ -160,6 +161,7 @@ export default function AppRouter() {
                 <Route path="/menu" element={<MenuPage />} />
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/location" element={<LocationPage />} />
+                <Route path="/privacy" element={<PrivacyPage />} />
               </Routes>
             </div>
           </motion.div>

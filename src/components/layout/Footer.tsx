@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 
 interface FooterProps {
   className?: string;
@@ -31,9 +32,17 @@ export default function Footer({ className = '', delay = 0 }: FooterProps) {
           />
         </div>
 
-        <p className="text-white/50 text-sm">
-          (c) 2025 Ho Lee Bao - Copenhagen, Denmark
-        </p>
+        <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+          <p className="text-white/50 text-sm">
+            (c) 2025 Ho Lee Bao - Copenhagen, Denmark
+          </p>
+          <Link
+            to="/privacy"
+            className="text-white/60 hover:text-white transition-colors text-sm font-medium underline-offset-4 hover:underline"
+          >
+            Privacy Policy
+          </Link>
+        </div>
 
         <div className="flex items-center gap-4">
           <button
