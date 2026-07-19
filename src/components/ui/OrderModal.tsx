@@ -17,6 +17,12 @@ const WOLT_URL = 'https://wolt.com/en/dnk/copenhagen/restaurant/ho-lee-bao';
 const RESTAURANT = { lat: 55.68276395, lng: 12.55632183 };
 const DELIVERY_RADIUS_KM = 4;
 
+// Both read off the live Dully storefront config (_minDeliveryBasketPrice = 299,
+// "Levering fra 39 kr"). Stated up front so nobody is routed to Dully only to be
+// stopped by the minimum at checkout.
+const DELIVERY_FEE_FROM_KR = 39;
+const DELIVERY_MINIMUM_KR = 299;
+
 const DAWA_AUTOCOMPLETE = 'https://api.dataforsyningen.dk/adresser/autocomplete';
 
 // DAWA searches all of Denmark, so a bare "Nørrebrogade 12" resolves to Vejle.
@@ -221,7 +227,7 @@ export function OrderModal({ open, onClose }: { open: boolean; onClose: () => vo
                     <span>
                       Get it delivered
                       <span className="block text-sm font-medium opacity-70">
-                        From 39 kr. Tell us where you are
+                        From {DELIVERY_FEE_FROM_KR} kr. Tell us where you are
                       </span>
                     </span>
                   </button>
@@ -316,7 +322,8 @@ export function OrderModal({ open, onClose }: { open: boolean; onClose: () => vo
                             We deliver to you.
                           </p>
                           <p className="mt-1 text-sm text-white/70">
-                            {verdict.distanceKm.toFixed(1)} km from the kitchen. Delivery from 39 kr.
+                            {verdict.distanceKm.toFixed(1)} km from the kitchen. Delivery from{' '}
+                            {DELIVERY_FEE_FROM_KR} kr, minimum order {DELIVERY_MINIMUM_KR} kr.
                           </p>
                           <a
                             href={DULLY_URL}
@@ -330,15 +337,30 @@ export function OrderModal({ open, onClose }: { open: boolean; onClose: () => vo
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                             </svg>
                           </a>
+                          {/*
+                            Dully has no deep link for fulfilment mode: it stores the choice in
+                            server-side session state and always loads in pickup mode
+                            (_isDelivery = false). So the customer has to switch it themselves.
+                          */}
+                          <p className="mt-3 text-center text-xs text-white/60">
+                            Ordering opens on pickup. Tap{' '}
+                            <span className="font-bold text-white/80">Levering</span> at the top to
+                            switch it to delivery.
+                          </p>
                         </>
                       ) : (
                         <>
                           <p className="text-sm font-bold text-white">
                             You are outside our delivery zone.
                           </p>
+                          {/*
+                            Deliberately does not promise Wolt will serve them: Wolt's own
+                            structured data declares a 3 km service radius, which is tighter
+                            than our 4 km, so anyone reaching this branch may be outside it too.
+                          */}
                           <p className="mt-1 text-sm text-white/70">
                             {verdict.distanceKm.toFixed(1)} km from the kitchen, and we drive up to{' '}
-                            {DELIVERY_RADIUS_KM} km. Wolt can still bring it to you.
+                            {DELIVERY_RADIUS_KM} km. Wolt may still deliver to you.
                           </p>
                           <a
                             href={WOLT_URL}
