@@ -1,6 +1,7 @@
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useState } from 'react';
+import OrderButton from '../ui/OrderModal';
 
 export default function Navigation() {
   const location = useLocation();
@@ -44,25 +45,8 @@ export default function Navigation() {
               </Link>
             ))}
 
-            {/* Order Buttons */}
-            <div className="flex gap-2">
-              <a
-                href="https://holeebao.dully.io/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-4 py-2 bg-white rounded-full text-bao-golden-dark font-bold text-sm hover:scale-105 transition-transform"
-              >
-                Pickup
-              </a>
-              <a
-                href="https://wolt.com/en/dnk/copenhagen/restaurant/ho-lee-bao"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-4 py-2 bg-white rounded-full text-bao-golden-dark font-bold text-sm hover:scale-105 transition-transform"
-              >
-                Delivery
-              </a>
-            </div>
+            {/* Order */}
+            <OrderButton className="px-5 py-2 bg-white rounded-full text-bao-golden-dark font-bold text-sm hover:scale-105 transition-transform" />
 
             {/* Instagram Link */}
             <a
@@ -112,22 +96,10 @@ export default function Navigation() {
                 {link.label}
               </Link>
             ))}
-            <a
-              href="https://holeebao.dully.io/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block py-3 text-white font-bold"
-            >
-              Order Pickup →
-            </a>
-            <a
-              href="https://wolt.com/en/dnk/copenhagen/restaurant/ho-lee-bao"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block py-3 text-white font-bold"
-            >
-              Order Delivery →
-            </a>
+            <OrderButton
+              className="block w-full py-3 text-left text-white font-bold"
+              label="Order now →"
+            />
             <a
               href="https://www.instagram.com/holeebao.cph/"
               target="_blank"

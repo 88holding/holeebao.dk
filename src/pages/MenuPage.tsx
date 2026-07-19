@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import Footer from '../components/layout/Footer';
 import OpenStatus from '../components/ui/OpenStatus';
 import MenuViewer from '../components/ui/MenuViewer';
+import OrderButton from '../components/ui/OrderModal';
 
 const NOTES = [
   { en: 'Order at the bar', zh: '请在吧台点餐' },
@@ -49,22 +50,10 @@ export default function MenuPage() {
 
         {/* Order CTAs */}
         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a
-            href="https://holeebao.dully.io/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-lg font-bold text-bao-golden-dark transition-all duration-300 hover:scale-105 hover:shadow-xl"
-          >
-            Order Pickup
-          </a>
-          <a
-            href="https://wolt.com/en/dnk/copenhagen/restaurant/ho-lee-bao"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border-2 border-white px-8 py-4 text-lg font-bold text-white transition-all duration-300 hover:scale-105 hover:bg-white hover:text-bao-golden-dark"
-          >
-            Order Delivery
-          </a>
+          <OrderButton
+            className="inline-flex items-center gap-2 rounded-full bg-white px-10 py-4 text-lg font-bold text-bao-golden-dark transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            label="Order now"
+          />
         </div>
 
         <Footer className="mt-12" />
