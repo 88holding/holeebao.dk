@@ -5,7 +5,7 @@ import TiltWrapper from '../components/effects/TiltWrapper';
 import Footer from '../components/layout/Footer';
 import OpenStatus from '../components/ui/OpenStatus';
 import MenuViewer from '../components/ui/MenuViewer';
-import OrderButton from '../components/ui/OrderModal';
+import OrderButton, { WoltFallbackNote } from '../components/ui/OrderModal';
 
 export default function HomePage() {
   const emailUser = 'info';
@@ -174,12 +174,15 @@ export default function HomePage() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            <OrderButton className="inline-flex items-center gap-3 px-10 py-4 bg-white rounded-full text-bao-golden-dark font-bold text-lg hover:scale-105 hover:shadow-xl transition-all duration-300">
-              Order now
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-              </svg>
-            </OrderButton>
+            <div className="flex flex-col items-center gap-3">
+              <OrderButton className="inline-flex items-center gap-3 rounded-full bg-white px-14 py-6 text-xl font-bold text-bao-golden-dark shadow-lg shadow-black/10 transition-all duration-300 hover:scale-105 hover:shadow-2xl sm:text-2xl">
+                Order now
+                <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </OrderButton>
+              <WoltFallbackNote />
+            </div>
           </motion.div>
         </div>
       </motion.section>

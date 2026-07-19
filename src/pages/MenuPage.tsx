@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 import Footer from '../components/layout/Footer';
 import OpenStatus from '../components/ui/OpenStatus';
 import MenuViewer from '../components/ui/MenuViewer';
-import OrderButton from '../components/ui/OrderModal';
+import OrderButton, { WoltFallbackNote } from '../components/ui/OrderModal';
 
 const NOTES = [
   { en: 'Order at the bar', zh: '请在吧台点餐' },
@@ -50,10 +50,15 @@ export default function MenuPage() {
 
         {/* Order CTAs */}
         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <OrderButton
-            className="inline-flex items-center gap-2 rounded-full bg-white px-10 py-4 text-lg font-bold text-bao-golden-dark transition-all duration-300 hover:scale-105 hover:shadow-xl"
-            label="Order now"
-          />
+          <div className="flex flex-col items-center gap-3">
+            <OrderButton className="inline-flex items-center gap-3 rounded-full bg-white px-14 py-6 text-xl font-bold text-bao-golden-dark shadow-lg shadow-black/10 transition-all duration-300 hover:scale-105 hover:shadow-2xl sm:text-2xl">
+              Order now
+              <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              </svg>
+            </OrderButton>
+            <WoltFallbackNote />
+          </div>
         </div>
 
         <Footer className="mt-12" />
