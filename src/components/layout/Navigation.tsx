@@ -46,7 +46,10 @@ export default function Navigation() {
             ))}
 
             {/* Order */}
-            <OrderButton className="px-5 py-2 bg-white rounded-full text-bao-golden-dark font-bold text-sm hover:scale-105 transition-transform" />
+            <OrderButton
+              menuAlign="right"
+              className="px-5 py-2 bg-white rounded-full text-bao-golden-dark font-bold text-sm hover:scale-105 transition-transform"
+            />
 
             {/* Instagram Link */}
             <a
@@ -97,6 +100,8 @@ export default function Navigation() {
               </Link>
             ))}
             <OrderButton
+              menuAlign="left"
+              wrapperClassName="w-full"
               className="block w-full py-3 text-left text-white font-bold"
               label="Order now →"
             />
