@@ -18,7 +18,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const PORT = 4173;
 const BASE = `http://localhost:${PORT}`;
-const ROUTES = ['/', '/menu', '/about', '/location', '/privacy'];
+const ROUTES = ['/', '/menu', '/about', '/catering', '/location', '/privacy'];
 
 // The app shows a ~1.2s loading screen before mounting the router, so wait
 // for an element that only exists once a real page has mounted (every page

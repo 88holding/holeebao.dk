@@ -11,6 +11,7 @@ export default function Navigation() {
     { path: '/', label: 'Home' },
     { path: '/menu', label: 'Menu' },
     { path: '/about', label: 'About' },
+    { path: '/catering', label: 'Catering' },
     { path: '/location', label: 'Location' },
   ];
 

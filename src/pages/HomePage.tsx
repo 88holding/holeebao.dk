@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import SteamEffect from '../components/effects/SteamEffect';
 import TiltWrapper from '../components/effects/TiltWrapper';
 import Footer from '../components/layout/Footer';
@@ -205,7 +206,14 @@ export default function HomePage() {
               Copenhagen's newest bao destination
             </p>
             <p className="text-white/70 text-lg sm:text-xl mt-3">
-              Open for catering, private events, and group orders.
+              Open for{' '}
+              <Link
+                to="/catering"
+                className="font-medium text-white/85 underline underline-offset-2 transition-colors hover:text-white"
+              >
+                catering
+              </Link>
+              , private events, and group orders.
             </p>
             <p className="text-white/70 text-lg sm:text-xl mt-2">
               Contact us:{' '}
