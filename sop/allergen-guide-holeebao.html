@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Holeebao allergen guide</title>
+<style>
+@page { size: 250mm 250mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+/* Authored on a 1400x1400 canvas; print scales it onto the 250mm square. */
+html, body { width: 1400px; height: 1400px; overflow: hidden; }
+@media print { html { zoom: 0.6749; } }
+body { background: #FFF9EF; color: #1C1A17; font-variant-numeric: tabular-nums;
+  font-family: "Avenir Next", Avenir, "Heiti SC", STHeiti, sans-serif;
+  -webkit-font-smoothing: antialiased; }
+.sheet { height: 1400px; padding: 34px 40px 28px; display: flex; flex-direction: column; }
+
+.top { display: flex; align-items: center; gap: 28px; }
+.mascots { height: 74px; }
+.mast h1 { font-family: "Helvetica Neue", Helvetica, sans-serif; font-stretch: condensed;
+  font-weight: 900; font-size: 50px; line-height: 1; letter-spacing: .2px; }
+.mast h1 b { color: #8A5F12; }
+.mast p { font-size: 17px; line-height: 1.35; margin-top: 6px; }
+.key { margin-left: auto; border: 2px solid #1C1A17; border-radius: 14px; padding: 12px 18px;
+  font-size: 16px; font-weight: 600; line-height: 1.5; }
+.key img { height: 24px; vertical-align: -6px; margin-right: 8px; }
+.key .may { opacity: .35; }
+
+.legend { display: grid; grid-template-columns: repeat(9, 1fr); margin-top: 18px;
+  border-top: 1.5px solid #dcd3c2; border-bottom: 1.5px solid #dcd3c2; }
+.lg { display: flex; align-items: center; gap: 8px; padding: 8px 6px 8px 12px;
+  font-size: 16px; font-weight: 600; }
+.lg + .lg { border-left: 1.5px solid #dcd3c2; }
+.lgicon { height: 28px; width: 28px; object-fit: contain; }
+
+.cols { display: flex; flex: 1; min-height: 0; margin-top: 4px; }
+.col { flex: 1; padding: 0 16px; }
+.col:first-child { padding-left: 0; }
+.col:last-child { padding-right: 0; }
+.col + .col { border-left: 1.5px solid #dcd3c2; }
+.dish { padding: 15px 0 14px; }
+.dish + .dish { border-top: 1.5px solid #ebe3d3; }
+.dhead { display: flex; align-items: baseline; gap: 8px; }
+.num { width: 25px; height: 25px; flex: none; border-radius: 50%; background: #E8B84D;
+  color: #1C1A17; font-size: 14px; font-weight: 800; display: flex; align-items: center;
+  justify-content: center; align-self: center; }
+.dname { font-size: 22px; font-weight: 700; letter-spacing: -.2px; line-height: 1.15; }
+.zh { font-size: 15px; color: #8A5F12; font-weight: 600; white-space: nowrap; }
+.ing { font-size: 16px; line-height: 1.35; margin: 5px 0 0 33px; }
+.marks { display: flex; gap: 15px; margin: 9px 0 0 33px; }
+.mark { height: 29px; width: 29px; object-fit: contain; }
+.mark.may { opacity: .35; }
+
+.qrwrap { position: relative; margin-top: 14px; }
+.qrpill { position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+  background: #1C1A17; color: #FFF9EF; border-radius: 14px; padding: 5px 20px 6px;
+  font-family: "Helvetica Neue", Helvetica, sans-serif; font-stretch: condensed;
+  font-weight: 900; font-size: 18px; letter-spacing: .3px; white-space: nowrap; }
+.qr { border: 2px solid #1C1A17; border-radius: 16px; padding: 22px 22px 14px;
+  display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 28px; row-gap: 6px; }
+.qrow { display: flex; align-items: center; gap: 10px; font-size: 16px; line-height: 1.3;
+  padding-bottom: 5px; border-bottom: 1px solid #ebe3d3; }
+.qa { display: flex; align-items: center; gap: 8px; font-weight: 700; width: 128px; flex: none; }
+.qicon { height: 24px; width: 24px; object-fit: contain; }
+.qn { font-weight: 600; }
+.qnote { grid-column: 1 / -1; font-size: 14px; margin-top: 4px; }
+
+.foot { font-size: 14px; line-height: 1.4; margin-top: 10px; display: flex; gap: 40px; }
+</style></head><body><div class="sheet">
+
+<div class="top">
+  <img class="mascots" src="allergen-icons/holeebao-mascots.png" alt="Holeebao">
+  <div class="mast">
+    <h1>HOLEEBAO <b>ALLERGEN &amp; DIETARY GUIDE</b></h1>
+    <p>Please inform our staff of any allergies. While we take care,<br>
+    we cannot guarantee a completely allergen-free kitchen.</p>
+  </div>
+  <div class="key">
+    <div><img src="allergen-icons/soy.svg" alt="">Contains</div>
+    <div><img class="may" src="allergen-icons/soy.svg" alt="">May contain</div>
+  </div>
+</div>
+
+<div class="legend"><div class="lg"><img class="lgicon" src="allergen-icons/gluten.png" alt=""><span>Gluten</span></div><div class="lg"><img class="lgicon" src="allergen-icons/shellfish.png" alt=""><span>Shellfish</span></div><div class="lg"><img class="lgicon" src="allergen-icons/egg.png" alt=""><span>Egg</span></div><div class="lg"><img class="lgicon" src="allergen-icons/dairy.png" alt=""><span>Dairy</span></div><div class="lg"><img class="lgicon" src="allergen-icons/soy.svg" alt=""><span>Soy</span></div><div class="lg"><img class="lgicon" src="allergen-icons/sesame.png" alt=""><span>Sesame</span></div><div class="lg"><img class="lgicon" src="allergen-icons/peanut.png" alt=""><span>Peanut</span></div><div class="lg"><img class="lgicon" src="allergen-icons/celery.svg" alt=""><span>Celery</span></div><div class="lg"><img class="lgicon" src="allergen-icons/sulphites.svg" alt=""><span>Sulphites</span></div></div>
+
+<div class="cols"><div class="col"><div class="dish"><div class="dhead"><span class="num">1</span><span class="dname">Mala Beef Bao</span><span class="zh">麻辣牛肉包</span></div><div class="ing">Steamed bun, mala beef.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">2</span><span class="dname">Char Siu Pork Bao</span><span class="zh">叉烧包</span></div><div class="ing">Steamed bun, BBQ pork.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">3</span><span class="dname">Har Gow</span><span class="zh">虾饺</span></div><div class="ing">Crystal dumplings, shrimp, bamboo.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark may" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">4</span><span class="dname">Siu Mai</span><span class="zh">烧卖</span></div><div class="ing">Pork, shiitake, shrimp.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">5</span><span class="dname">Xiao Long Bao</span><span class="zh">小笼包</span></div><div class="ing">Pork broth, pork, scallions, ginger.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">6</span><span class="dname">Spinach Fun Gor</span><span class="zh">菠汁粉粿</span></div><div class="ing">Peanuts, bamboo, water chestnut, celery, pork.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark" src="allergen-icons/peanut.png" alt=""><img class="mark" src="allergen-icons/celery.svg" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">7</span><span class="dname">Char Siu Cheung Fun</span><span class="zh">叉烧肠粉</span></div><div class="ing">Rice rolls, BBQ pork, soy sauce.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark may" src="allergen-icons/sesame.png" alt=""></div></div></div><div class="col"><div class="dish"><div class="dhead"><span class="num">8</span><span class="dname">Shrimp Cheung Fun</span><span class="zh">红米肠粉</span></div><div class="ing">Rice rolls, crispy shrimp, soy sauce.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark may" src="allergen-icons/sesame.png" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">9</span><span class="dname">Steamed Chicken Feet</span><span class="zh">豉汁凤爪</span></div><div class="ing">Black bean sauce, chili, scallions.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">10</span><span class="dname">Ham Sui Gok</span><span class="zh">咸水角</span></div><div class="ing">Rice puffs, pork, dried shrimp, shiitake.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">11</span><span class="dname">Shrimp Toast</span><span class="zh">虾多士</span></div><div class="ing">Shrimp, sesame seeds, sweet chili dip.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/egg.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">12</span><span class="dname">Crispy Cheese Spring Rolls</span><span class="zh">素鸭春卷</span></div><div class="ing">Seitan, melted cheese.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/dairy.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">13</span><span class="dname">Chili Oil Dumplings</span><span class="zh">红油鸡肉饺</span></div><div class="ing">Chicken, chili oil, coriander.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">14</span><span class="dname">Pork & Chive Dumplings</span><span class="zh">韭菜猪肉水饺</span></div><div class="ing">Pork, chives.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""></div></div></div><div class="col"><div class="dish"><div class="dhead"><span class="num">15</span><span class="dname">Mala Beef Dumplings</span><span class="zh">麻辣牛肉水饺</span></div><div class="ing">Mala beef.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">16</span><span class="dname">Wonton Noodle Soup</span><span class="zh">云吞面</span></div><div class="ing">Pork & shrimp wontons, egg noodles.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/egg.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">17</span><span class="dname">Wonton Tossed Noodles</span><span class="zh">云吞拌面</span></div><div class="ing">Pork & shrimp wontons, egg noodles, soy.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/shellfish.png" alt=""><img class="mark" src="allergen-icons/egg.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">18</span><span class="dname">Braised Beef Rice</span><span class="zh">炆牛肉饭</span></div><div class="ing">Beef, rice, peanuts, pickled carrot.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""><img class="mark" src="allergen-icons/sesame.png" alt=""><img class="mark" src="allergen-icons/peanut.png" alt=""><img class="mark may" src="allergen-icons/sulphites.svg" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">19</span><span class="dname">Egg Tart</span><span class="zh">蛋挞</span></div><div class="ing">Butter pastry, egg custard.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/egg.png" alt=""><img class="mark" src="allergen-icons/dairy.png" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">20</span><span class="dname">Bolo Bao</span><span class="zh">菠萝包</span></div><div class="ing">Custard or black sesame.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/egg.png" alt=""><img class="mark" src="allergen-icons/dairy.png" alt=""><img class="mark may" src="allergen-icons/sesame.png" alt=""></div></div><div class="dish"><div class="dhead"><span class="num">21</span><span class="dname">You Tiao & Soy Milk</span><span class="zh">油条配豆浆</span></div><div class="ing">Dough sticks, soy milk.</div><div class="marks"><img class="mark" src="allergen-icons/gluten.png" alt=""><img class="mark" src="allergen-icons/egg.png" alt=""><img class="mark" src="allergen-icons/dairy.png" alt=""><img class="mark" src="allergen-icons/soy.svg" alt=""></div></div></div></div>
+
+<div class="qrwrap">
+  <div class="qrpill">QUICK REFERENCE: ALLERGIC TO, DO NOT SERVE</div>
+  <div class="qr"><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/gluten.png" alt="">Gluten</span><span class="qn">every dish</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/shellfish.png" alt="">Shellfish</span><span class="qn">2 to 4, 6 to 12, 14, 16, 17</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/egg.png" alt="">Egg</span><span class="qn">11, 16, 17, 19 to 21</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/dairy.png" alt="">Dairy</span><span class="qn">12, 19 to 21</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/soy.svg" alt="">Soy</span><span class="qn">all except 3, 19, 20</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/sesame.png" alt="">Sesame</span><span class="qn">all except 19, 21</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/peanut.png" alt="">Peanut</span><span class="qn">6, 18</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/celery.svg" alt="">Celery</span><span class="qn">6</span></div><div class="qrow"><span class="qa"><img class="qicon" src="allergen-icons/sulphites.svg" alt="">Sulphites</span><span class="qn">1, 3, 4, 6, 9 to 11, 13, 15 to 18</span></div>
+    <div class="qnote">Lists include every "may contain". Fish, nuts (tree nuts), mustard and lupin are not used in any dish.</div>
+  </div>
+</div>
+
+<div class="foot">
+  <div>Soy and gluten: soy sauce, hoisin, char siu, hot pot base. Shellfish: shrimp and oyster sauce.<br>
+  Sesame: sesame oil. Sulphites may occur in dried mushrooms, pickled vegetables and chili oil.</div>
+  <div>One kitchen, shared steamers,<br>one fryer and shared pots.</div>
+</div>
+
+</div></body></html>
