@@ -5,6 +5,7 @@ import SteamEffect from '../components/effects/SteamEffect';
 import TiltWrapper from '../components/effects/TiltWrapper';
 import Footer from '../components/layout/Footer';
 import OpenStatus from '../components/ui/OpenStatus';
+import { CLOSURE_NOTICE } from '../data/hours';
 import MenuViewer from '../components/ui/MenuViewer';
 import OrderButton, { WoltFallbackNote } from '../components/ui/OrderModal';
 
@@ -300,6 +301,9 @@ export default function HomePage() {
                   <span className="text-gray-900 font-bold">12:00 - 21:00</span>
                 </div>
               </div>
+              <p className="text-gray-900 font-semibold text-sm mt-4 text-center bg-bao-cream rounded-lg px-3 py-2">
+                {CLOSURE_NOTICE}
+              </p>
               <p className="text-gray-900 font-semibold text-sm mt-4 text-center">
                 Kitchen closes at 20:45
               </p>

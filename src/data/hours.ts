@@ -20,6 +20,25 @@ export const SCHEDULE: DaySchedule[] = [
   { open: H(12), kitchen: KITCHEN_CLOSE, close: DOORS_CLOSE }, // Sat
 ];
 
+// Christmas 2026: one extra Monday service, then closed until the rebrand.
+// No reopening date yet: when there is one, give CLOSED_FROM an end and restore the schedule.
+export const CLOSED_FROM = new Date('2026-12-21T21:00:00+01:00');
+export const CLOSURE_NOTICE = 'Extra open Monday 21 December, 17:00 to 21:00. Then closed for Christmas from 22 December. Reopening date to follow.';
+const EXTRA_OPEN: Record<string, DaySchedule> = {
+  '2026-12-21': { open: H(17), kitchen: KITCHEN_CLOSE, close: DOORS_CLOSE },
+};
+
+/** Copenhagen calendar date as YYYY-MM-DD. */
+function copenhagenDate(date: Date): string {
+  return date.toLocaleDateString('en-CA', { timeZone: 'Europe/Copenhagen' });
+}
+
+/** The schedule for the Copenhagen day `daysAhead` after `date`, extra days included. */
+function dayAt(date: Date, dow: number, daysAhead: number): DaySchedule {
+  const key = copenhagenDate(new Date(date.getTime() + daysAhead * 86_400_000));
+  return key in EXTRA_OPEN ? EXTRA_OPEN[key] : SCHEDULE[(dow + daysAhead) % 7];
+}
+
 const DAY_NAMES = [
   'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday',
 ];
@@ -73,8 +92,11 @@ function humanGap(sec: number): string {
 }
 
 export function getStatus(date: Date): OpenStatus {
+  if (date.getTime() >= CLOSED_FROM.getTime()) {
+    return { state: 'closed', label: 'Closed', detail: 'Closed for Christmas. Reopening date to follow' };
+  }
   const { dow, seconds } = copenhagenParts(date);
-  const today = SCHEDULE[dow];
+  const today = dayAt(date, dow, 0);
 
   if (today && seconds >= today.open && seconds < today.kitchen) {
     return {
@@ -102,11 +124,11 @@ export function getStatus(date: Date): OpenStatus {
     nextOpen = today.open;
   } else {
     for (let i = 1; i <= 7; i++) {
-      const d = (dow + i) % 7;
-      if (SCHEDULE[d]) {
-        nextDow = d;
+      const day = dayAt(date, dow, i);
+      if (day) {
+        nextDow = (dow + i) % 7;
         daysAhead = i;
-        nextOpen = SCHEDULE[d]!.open;
+        nextOpen = day.open;
         break;
       }
     }

@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { useEffect } from 'react';
 import Footer from '../components/layout/Footer';
 import OpenStatus from '../components/ui/OpenStatus';
+import { CLOSURE_NOTICE } from '../data/hours';
 
 // SVG Icon component
 const LocationIcon = ({ type }: { type: string }) => {
@@ -135,6 +136,9 @@ export default function LocationPage() {
             </div>
 
             <div className="mt-8 text-center space-y-1">
+              <p className="text-white font-bold text-sm max-w-md mx-auto mb-3">
+                {CLOSURE_NOTICE}
+              </p>
               <p className="text-white font-medium text-sm">
                 Kitchen closes at 20:45
               </p>
